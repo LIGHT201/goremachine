@@ -15,6 +15,7 @@
         <script src="/js/titlescroll.js"></script>
         <script src="/js/main.js"></script>
         <script src="js/navigation.js" defer></script>
+        <script src="/js/commits.js" defer></script>
         <script src="/js/emojis.js" defer></script>
         <script src="/js/about.js" defer></script>
         <link rel="icon" type="image/x-icon" href="/assets/ico.png">
@@ -28,10 +29,11 @@
             <!-- Side content -->
             <nav class="side-content" data-site-navigation aria-label="Main navigation"></nav>
             <main class="main-content about-main">
-                <!-- Github content -->
-                <!-- This shows my commits for this repo -->
-
-                
+                <section class="commit-history" aria-labelledby="commit-heading">
+                    <h1 id="commit-heading">Commits</h1>
+                    <p id="commit-status" role="status" aria-live="polite">Loading commits...</p>
+                    <ol id="commit-list" class="commit-list"></ol>
+                </section>
             </main>
 
         </div>

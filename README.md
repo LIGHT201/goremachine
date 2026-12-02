@@ -5,7 +5,7 @@
 
 # Copilot Usage
 
-You can see Copilot as a contributor, though it is mainly used to clean up HTML, CSS, and Javascript and checking for logic errors.
+You can see Copilot as a contributor, though it is mainly used to clean up HTML, CSS, JS, checking for logic errors, and creating JS scripts above my current skill level. HTML and CSS is worked on by me unless Copilot is needed.
 
 # Where to contact me.
 

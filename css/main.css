@@ -118,6 +118,59 @@ body {
     border: 0;
 }
 
+.commit-history h1 {
+    margin: 0 0 6px;
+    font-size: 18px;
+}
+
+.commit-history > p {
+    margin: 0 0 8px;
+    color: #b7c1b7;
+}
+
+.commit-list {
+    display: grid;
+    gap: 7px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.commit-link {
+    display: grid;
+    gap: 3px;
+    padding: 8px;
+    border: 1px solid var(--primary-color);
+    border-radius: var(--border-radius);
+    background-color: var(--summary-bg);
+    color: var(--font-color);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.commit-link:hover,
+.commit-link:focus-visible {
+    background-color: var(--primary-color);
+}
+
+.commit-author {
+    font-weight: bold;
+}
+
+.commit-coauthors {
+    color: #b7c1b7;
+    font-size: 10px;
+}
+
+.commit-date {
+    color: #b7c1b7;
+    font-size: 10px;
+}
+
+.commit-message {
+    white-space: pre-wrap;
+}
+
 /* Navigation */
 .buttonsd {
     display: flex;
